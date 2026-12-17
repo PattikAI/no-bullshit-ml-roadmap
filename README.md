@@ -2,7 +2,7 @@
 
 **A first-principles, self-taught machine learning, deep learning, PyTorch, and AI research engineering roadmap from linear algebra to from-scratch I-JEPA and V-JEPA.**
 
-Curated and maintained by **Pattik** (`https://github.com/PattikAI/no-bs-ml-roadmap`)
+Curated and maintained by **Pattik** (`https://github.com/PattikAI/no-bullshit-ml-roadmap`)
 
 Most machine learning roadmaps on GitHub are bookmark graveyards. Someone scrapes twenty Coursera links, wraps them in a neat diagram, tells you to `import sklearn` on day one, and calls it a curriculum. Nobody who actually trains models, debugs distributed runs, or gets hired at a frontier AI lab learned that way. They just look good as LinkedIn posts.
 
